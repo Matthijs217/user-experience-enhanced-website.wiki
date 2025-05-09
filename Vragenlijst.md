@@ -16,13 +16,13 @@
 | Ik weet wat objecten, arrays, strings, [loops](https://github.com/Matthijs217/user-experience-enhanced-website/blob/main/views/vacatures.liquid#L84), [variabelen](https://github.com/Matthijs217/user-experience-enhanced-website/blob/main/views/vacatures.liquid#L220), [functies](https://github.com/Matthijs217/user-experience-enhanced-website/blob/main/views/vacatures.liquid#L148) en parameters zijn, en kan die in JavaScript inzetten | 2 | 
 | Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop | 1 | 
 | Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen | 1 | 
-| Ik weet hoe ik formulieren pro-actief kan valideren met client-side code | 0 | 
+| Ik weet hoe ik formulieren pro-actief kan [valideren](https://github.com/Matthijs217/user-experience-enhanced-website/blob/main/views/vacatures.liquid#L113) met client-side code | 2 | 
 | Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf | 1 | 
-| Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen | 2 | 
+| Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan [oplossen](https://github.com/Matthijs217/user-experience-enhanced-website/blob/main/views/vacature.liquid#L13) | 2 | 
 | Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren | 1 | 
 | Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen | 2 | 
-| Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren | 2 | 
-| Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen | 2 | 
+| Ik kan UI states in meerdere lagen van [progressive enhancement](https://github.com/Matthijs217/user-experience-enhanced-website/blob/main/views/vacatures.liquid#L107-L133) inzetten om de UX te [verbeteren](https://github.com/Matthijs217/user-experience-enhanced-website/blob/main/public/script.js) | 2 | 
+| Ik kan een UI [leuker](https://github.com/Matthijs217/user-experience-enhanced-website/blob/main/views/vacatures.liquid#L169-L171) en [prettiger](https://github.com/Matthijs217/user-experience-enhanced-website/blob/main/public/style.css#L425-L428) maken, zonder de core functionaliteit uit het oog te verliezen | 2 | 
 | Ik kan scroll-driven animations inzetten om de UI beter te maken | 1 | 
 | Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS | 1 | 
 | Alle punten | 47 | 
