@@ -25,4 +25,6 @@
 | Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen | 2 | 
 | Ik kan scroll-driven animations inzetten om de UI beter te maken | 1 | 
 | Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS | 1 | 
+| Alle punten | 47 | 
+
 
